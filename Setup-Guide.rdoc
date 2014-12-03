@@ -1,0 +1,27 @@
+=== System Requirements
+
+The Koha_EDS Plugin requires a minimum Koha version 3.12.02 and should have plugins enabled.
+
+To learn more about plugins in Koha visit the below URLs
+
+Koha Community: http://manual.koha-community.org/3.12/en/pluginsystem.html
+Koha Geek: http://kohageek.blogspot.com.au/2013/09/how-to-setup-plugin-system-in-koha.html
+
+=== Installation
+To install the plugin; download the .kpz file and login to Koha Admin
+
+Go to http://<admin URL>/cgi-bin/koha/plugins/plugins-home.pl
+Upload the Koha Plugin file.
+Click Run tool in the plugin home page to access the setup tool.
+Login to the server and run chmod 755 on the EDS plugin directory
+Refer to notes on the run tool to patch core Koha files (only 2 as of version 3.16).
+Return to the Plugin home screen and click configure.
+Complete the configuration form and save changes.
+Return to the configuration form and click the "Update Info" button to connect to EDS.
+
+
+
+
+
+
+
