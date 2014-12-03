@@ -10,14 +10,20 @@ Koha Geek: http://kohageek.blogspot.com.au/2013/09/how-to-setup-plugin-system-in
 === Installation
 To install the plugin; download the .kpz file and login to Koha Admin
 
-Go to (({http://<admin URL>/cgi-bin/koha/plugins/plugins-home.pl}))
+Go to {http ://<admin URL>/cgi-bin/koha/plugins/plugins-home.pl}
 
 Upload the Koha Plugin file.
+
 Click Run tool in the plugin home page to access the setup tool.
+
 Login to the server and run chmod 755 on the EDS plugin directory
+
 Refer to notes on the run tool to patch core Koha files (only 2 as of version 3.16).
+
 Return to the Plugin home screen and click configure.
+
 Complete the configuration form and save changes.
+
 Return to the configuration form and click the "Update Info" button to connect to EDS.
 
 
