@@ -1,0 +1,3 @@
+A .kpz file is simply a .zip file renamed with the extension .kpz.
+
+To create a .kpz package for the EDS plugin; zip the Koha folder and rename to .kpz.
