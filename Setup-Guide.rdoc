@@ -5,6 +5,7 @@ The Koha_EDS Plugin requires a minimum Koha version 3.12.02 and should have plug
 To learn more about plugins in Koha visit the below URLs
 
 Koha Community: http://manual.koha-community.org/3.12/en/pluginsystem.html
+
 Koha Geek: http://kohageek.blogspot.com.au/2013/09/how-to-setup-plugin-system-in-koha.html
 
 === Installation
