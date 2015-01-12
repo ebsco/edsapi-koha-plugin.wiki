@@ -9,4 +9,5 @@ This feature is available in the form of a carousel allowing users to see the be
 ![Live update](https://cdn.rawgit.com/ebsco/edsapi-koha-plugin/master/Xtras-help/researchstarters/image002.png) 
 
 Visit the below URL to learn more about Research Starters.
+
 http://support.ebscohost.com/knowledge_base/detail.php?topic=996&id=6951&page=1 
