@@ -1,5 +1,0 @@
-Welcome to the edsapi-koha-plugin wiki!
-
-
-You can access the installation guide from
-https://widgets.ebscohost.com/prod/api/koha/InstallationGuide.docx
