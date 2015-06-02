@@ -7,4 +7,3 @@
    </Location>
 
 for Ubuntu
-Thanks to Robin Sheat
