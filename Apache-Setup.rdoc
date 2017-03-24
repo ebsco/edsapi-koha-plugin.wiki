@@ -3,7 +3,7 @@ On Debian
 *********
 
 sudo nano /etc/apache2/sites-available/library 
-Add the following line  at the bottom of the file,
+Add the following line between <VirtualHost /> just after all the include statements,
 Alias /plugin/ "/var/lib/koha/instancename/plugins/"
 
 --------------------------------------------------
