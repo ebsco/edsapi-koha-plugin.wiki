@@ -1,3 +1,11 @@
+On Debian
+*********
+sudo nano /etc/apache2/sites-available/library 
+Add the following line  at the bottom of the file,
+Alias /plugin/ "/var/lib/koha/instancename/plugins/"
+--------------------------------------------------
+On Ubuntu
+*********
    Alias /plugin/ "/var/lib/koha/instancename/plugins/"
    <Location "/plugin/">
      Options ExecCGI
@@ -5,5 +13,3 @@
      AllowOverride All
      Require all granted
    </Location>
-
-for Ubuntu
