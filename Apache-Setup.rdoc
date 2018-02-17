@@ -18,3 +18,14 @@ On Ubuntu
      AllowOverride All
      Require all granted
    </Location>
+
+
+
+
+
+
+
+----------------------------
+
+Also see
+https://github.com/ebsco/edsapi-koha-plugin/issues/24
