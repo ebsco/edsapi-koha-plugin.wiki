@@ -1,3 +1,10 @@
+Go to the plugin directory /var/lib/koha/<INSTANCENAME>/plugins/
+Run command zip -r Koha.zip Koha
+
 A .kpz file is simply a .zip file renamed with the extension .kpz.
 
 To create a .kpz package for the EDS plugin; zip the Koha folder and rename to .kpz.
+
+IMPORTANT: zipping in linux will maintain the folder/file permissions necessary to install the plugin. 
+
+Run Chmod 755 after installing the plugin if folder/file permissions are not part of the zip file.
