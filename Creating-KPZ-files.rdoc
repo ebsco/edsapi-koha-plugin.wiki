@@ -9,6 +9,8 @@ IMPORTANT: zipping in linux will maintain the folder/file permissions necessary 
 
 Run Chmod 755 after installing the plugin if folder/file permissions are not part of the zip file.
 
+------
+
 When releasing a new version; update the below files
 
 1) /Koha/Plugin/EDS/admin/release_notes.xml
