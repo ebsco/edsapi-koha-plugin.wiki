@@ -1,3 +1,7 @@
+Patching is no longer required from version plugin 16.11+
+This is done by copying the required files into the version directory /Koha/Plugin/EDS/opac/1711/
+Update the path in the files calling files if the folder path changes
+
 = Patches
 
 == What are Patches?
