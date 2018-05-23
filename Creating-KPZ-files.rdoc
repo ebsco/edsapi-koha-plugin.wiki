@@ -19,7 +19,6 @@ When releasing a new version; update the below files
     - minimum_version => '16.11',
 
 3) /Koha/Plugin/EDS/js/EDSScript.js
-
   - var versionEDSKoha = '17.11';
 
 4) File name includes version eds_plugin_17.05.kpz
