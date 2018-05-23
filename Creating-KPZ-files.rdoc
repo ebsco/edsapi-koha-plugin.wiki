@@ -14,11 +14,8 @@ When releasing a new version; update the below files
 1) /Koha/Plugin/EDS/admin/release_notes.xml
 
 2) /Koha/Plugin/EDS.pm
-
     - $mech->get('https://widgets.ebscohost.com/prod/api/koha/sha/1611.json');
-
     - our $VERSION = 16.1103;
-
     - minimum_version => '16.11',
 
 3) /Koha/Plugin/EDS/js/EDSScript.js
