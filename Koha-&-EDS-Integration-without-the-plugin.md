@@ -1,5 +1,7 @@
 If you'd like to have the dropdown search option for EDS, without the actual plugin you can add the below code to `OPACUserJS` setting with Koha.
 
+Note: The plugin should not be installed if you are using this script!
+
 **Don't forget to replace the placeholder values in edsSettings -> EDS URL your account and access details**
     
     var  edsSettings = {
