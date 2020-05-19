@@ -2,6 +2,11 @@ If you'd like to have the dropdown search option for EDS, without the actual plu
 
 Note: The plugin should not be installed if you are using this script!
 
+`"EDS Dropdown Text"`: The text for the Discovery option in the dropdown.
+
+`"EDS Default"`: Can be `true` or `false`. Defines whether EDS is the default option in the search dropdown.
+
+`"EDS URL"`: Your EDS access URL
 **Don't forget to replace the placeholder values in edsSettings -> EDS URL your account and access details**
     
     var  edsSettings = {
