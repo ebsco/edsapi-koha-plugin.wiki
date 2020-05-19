@@ -5,8 +5,8 @@ Note: The plugin should not be installed if you are using this script!
 **Don't forget to replace the placeholder values in edsSettings -> EDS URL your account and access details**
     
     var  edsSettings = {
-    	"EDS Dropdown Text": "Discovery",
-    	"EDS URL": "https://search.ebscohost.com/login.aspx?authtype=__AUTHTYPE__&custid=__CUSTID__&groupid=__GROUP__&profile=__PROFILE__",
+    "EDS Dropdown Text": "Discovery",
+    "EDS URL": "https://search.ebscohost.com/login.aspx?authtype=__AUTHTYPE__&custid=__CUSTID__&groupid=__GROUP__&profile=__PROFILE__",
         "EDS Default": true
     }
     
