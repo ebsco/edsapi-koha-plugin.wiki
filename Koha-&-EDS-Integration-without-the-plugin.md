@@ -12,3 +12,4 @@ Note: The plugin should not be installed if you are using this script!
     
     var selectE,selectL="beforeEnd";edsSettings["EDS Default"]&&(selectL="afterBegin"),document.querySelector("#searchform")&&((selectE=document.querySelector("#searchform select[name='idx']")).insertAdjacentHTML(selectL,'<option value="_eds">'+edsSettings["EDS Dropdown Text"]+"</option>"),document.querySelector("body#opac-main")&&(selectE.value="_eds"),document.querySelector("#searchform").onsubmit=function(e){"_eds"==selectE.value&&(e.preventDefault(),window.location=edsSettings["EDS URL"]+"&direct=true&bquery="+encodeURIComponent(document.querySelector("#searchform input[name='q']").value))});
     
+    
