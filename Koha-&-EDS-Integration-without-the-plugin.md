@@ -1,8 +1,8 @@
 If you'd like to have the dropdown search option for EDS, without the actual plugin you can add the below code to `OPACUserJS` setting with Koha.
 
-Note: The plugin should not be installed if you are using this script!
+**Note: The plugin should not be installed if you are using this script!**
 
-`"EDS Dropdown Text"`: The text for the Discovery option in the dropdown.
+`"EDS Dropdown Text"`: The text for the EDS option in the dropdown.
 
 `"EDS Default"`: Can be `true` or `false`. Defines whether EDS is the default option in the search dropdown.
 
