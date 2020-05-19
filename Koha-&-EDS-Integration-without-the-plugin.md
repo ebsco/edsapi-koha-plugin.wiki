@@ -6,7 +6,7 @@ Note: The plugin should not be installed if you are using this script!
 
 `"EDS Default"`: Can be `true` or `false`. Defines whether EDS is the default option in the search dropdown.
 
-`"EDS URL"`: Your EDS access URL
+`"EDS URL"`: Your EDS access URL.
 **Don't forget to replace the placeholder values in edsSettings -> EDS URL your account and access details**
     
     var  edsSettings = {
