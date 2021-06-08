@@ -11,8 +11,10 @@ In order to properly create a Pull Request that is easily testable by other user
 >> ii.  Minor Version is meant to be iterated with each merge.  For example, moving from 001 to 002.
 >> iii. Release notes should discuss what you fixed.
 >> iv.  If needed, update the readme as appropriate.
+
 > b. Build the kpz file as above and commit the changes to your repo.
 > c. Create a Pull Request for review to merge with the appropriate branch.
 >> i. Include instructions on what you expect to be tested and any concerns you would like testers to focus on.
+
 > d. Once at least one user has approved the work, the PR should be ready to merge.
 > e. Close any related issues with notes about which PR fixed the issues.
