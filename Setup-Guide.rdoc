@@ -9,7 +9,9 @@ Koha Community: http://manual.koha-community.org/3.12/en/pluginsystem.html
 Koha Geek: http://kohageek.blogspot.com.au/2013/09/how-to-setup-plugin-system-in-koha.html
 
 === Installation
-To install the plugin; download the .kpz file and login to Koha Admin
+Download the .kpz file release that matches your version of Koha
+
+Login to Koha Admin
 
 Go to {http ://<admin URL>/cgi-bin/koha/plugins/plugins-home.pl}
 
